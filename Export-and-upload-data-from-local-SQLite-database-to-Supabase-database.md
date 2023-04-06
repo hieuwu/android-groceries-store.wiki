@@ -1,0 +1,1 @@
+Export and upload data from local SQLite database to Supabase database
