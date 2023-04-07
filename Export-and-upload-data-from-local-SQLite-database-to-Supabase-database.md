@@ -1,1 +1,1 @@
-Export and upload data from local SQLite database to Supabase database
+If you already have some data in your SQLite database and want to move them to Supabase database, you can export them in the format of CSV file and upload them to Supabase database
