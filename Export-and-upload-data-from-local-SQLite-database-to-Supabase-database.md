@@ -19,3 +19,6 @@ Select your CSV file and see how the data is imported
 
 <img width="720" alt="Screen Shot 2023-04-07 at 20 55 55" src="https://user-images.githubusercontent.com/43868345/230642492-4e6b0cb3-ec8a-4e6c-a8f2-f06739eebe7f.png">
 
+
+> **Note**: Instead of uploading anh CSV, you can also paste data from Google Sheet, Excel to import data
+In case the CSV is in wrong format, you can open this CSV in Excel or Google Sheent, then copy data from the sheet and paste to Supabase dashboard
