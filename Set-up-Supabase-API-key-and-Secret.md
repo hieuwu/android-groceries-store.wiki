@@ -2,6 +2,7 @@ Set up API key and Secret securely
 
 API key and secret from any services are credential information, we should not want to expose these to others because some strangers will use it for bad purpose
 
+#### 1. Create local environment secret
 Create or edit `local.properties` file at top level (same level at build.gradle of the project). 
 
 > **Note**: This file should not be pushed directly to the repository, meaning that you should include this in `.gitignore` file
@@ -12,7 +13,7 @@ SECRET=YOUR_SUPABASE_SECRET
 SUPABASE_URL=YOUR_SUPABASE_URL
 
 ```
-
+#### 2. Read and set to `BuildConfig`
 In `build.gradle (app)`, create `Properties` object and read value from `local.properties`  set value for `BuildConfig` by calling `buildConfigField` method
 
 ```kotlin
@@ -33,6 +34,7 @@ defaultConfig {
 }
 ```
 
+#### 4. Use value from `BuildConfig`
 Read value from `BuildConfig` (Remember to import the right class, it is one from your project). For example:
 ```kotlin
 val url = BuildConfig.SUPABASE_URL
