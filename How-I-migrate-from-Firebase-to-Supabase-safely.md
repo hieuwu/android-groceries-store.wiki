@@ -1,0 +1,1 @@
+This page reflects my analysis on my current project using Firebase and my strategy to migrate to Supabase safely
