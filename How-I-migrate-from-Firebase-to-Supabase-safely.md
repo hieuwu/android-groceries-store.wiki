@@ -14,3 +14,10 @@ For more details, see: [Export and upload data from local SQLite database to Sup
 
 #### 3. Firebase vs Supabase
 This comparison is created from my experience working with this project, from the very beginning with Firebase, to the moment I decide to migrate to Supabase
+When I started with Firebase, I already knew there is also a backend as a service-Supabase with less money for subscription if needed. I chose Firebase because it is stable and backed by Google. Moreover, another point that makes me made the decision of using Firebase is that the platform has a curated document with detailed guidelines, best practices and many active SDKs.
+
+Because I want to use a backend to get information like products, categories and to store data like orders from user, the first and important feature I expect a backend-as-a-service should have is import and export data. These information are not changed frequently, but when I start with Firebase, I have to create lots of data and this limits me of creating more data for my app. The Json data import is a paid feature I know this is a trade off so I create them myself.
+
+During the development, I faced some issues regarding wrong data (my bad) that I made when created the data. The collection view on Firebase is aligned in tree type so it's quite hard to have an overview of our data in one collection at anh glance.
+
+
