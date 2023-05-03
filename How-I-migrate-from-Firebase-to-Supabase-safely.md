@@ -23,7 +23,15 @@ Dashboard of Firebase
 During the development, I faced some issues regarding wrong data (my bad) that I made when created the data. The collection view on Firebase is aligned in tree type so it's quite hard to have an overview of our data in one collection at a glance.
 With tree view, one benefit that I observe is that the ability to see set of nested data value. This gives me a very quick information while working with reference type.
 Options for adding fields are also limited. Firebase only allows us to create one primary key which is the id and we can not create multiple primary key (maybe I'm wrong but its not visible when I started a collection)
+All types of each field are simplify, which I like it a lot because I only want to care if a field is a string, number or reference, concern about bigInt or other type of data is not really important.
 
 We can not add auto-generated fields like default `id`, `created_at` or `last_updated` as normal database management tools
+
+SDKs
+To get data from Firebase,
+
+Documentation
+
+
 
 
