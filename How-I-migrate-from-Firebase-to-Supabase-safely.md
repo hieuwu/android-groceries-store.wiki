@@ -28,7 +28,8 @@ All types of each field are simplify, which I like it a lot because I only want 
 We can not add auto-generated fields like default `id`, `created_at` or `last_updated` as normal database management tools
 
 SDKs
-To get data from Firebase,
+
+Firebase provides set of SDKs to handle use cases in the app like authentication, data storage and retrieval. Every SDK is shipped with a curated document and very easy to setup. However, when I start, most of them are implemented in chaining method style. This makes the code to be really complex for some basic usages. When add more exception, it might lead to many of nested level of code block
 
 Documentation
 
