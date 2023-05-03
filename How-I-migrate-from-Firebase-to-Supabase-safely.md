@@ -19,6 +19,7 @@ When I started with Firebase, I already knew there is also a backend as a servic
 Because I want to use a backend to get information like products, categories and to store data like orders from user, the first and important feature I expect a backend-as-a-service should have is import and export data. These information are not changed frequently, but when I start with Firebase, I have to create lots of data and this limits me of creating more data for my app. The Json data import is a paid feature I know this is a trade off so I create them myself.
 
 Dashboard of Firebase
+
 During the development, I faced some issues regarding wrong data (my bad) that I made when created the data. The collection view on Firebase is aligned in tree type so it's quite hard to have an overview of our data in one collection at a glance.
 With tree view, one benefit that I observe is that the ability to see set of nested data value. This gives me a very quick information while working with reference type.
 Options for adding fields are also limited. Firebase only allows us to create one primary key which is the id and we can not create multiple primary key (maybe I'm wrong but its not visible when I started a collection)
