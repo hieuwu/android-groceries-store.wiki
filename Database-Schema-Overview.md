@@ -1,5 +1,3 @@
-# Database Schema Overview
-
 Below is text-based database schema for easier set up.
 
 ## Categories
